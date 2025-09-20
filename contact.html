@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Masilo Ronald Ramoshaba</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <!-- Header with background image -->
+    <section id="header" class="wrapper">
+      
+      <!-- Nav inside rectangle -->
+      <div id="nav-container">
+        <nav id="nav">
+          <ul>
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="myproject.html">PROJECTS & CVS</a></li>
+            <li class="current"><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <div id="contact-form">
+        <div>
+            <h1>Welcome!</h1>
+            <h4>If you have any inquiries or would like to discuss potential opportunities, I would love to hear from you. <span class="spans">Let's connect!</span></h4>
+        </div>
+        <p id="failure">Oopsie...message not sent.</p>
+        <p id="success">Your message was sent successfully. Thank you!</p>
+
+        <form id="contact-form" action="/some-server-endpoint" method="post">
+            <div>
+                <label for="name">
+                    <span class="required">Name: *</span>
+                    <input type="text" id="name" name="name" value="" placeholder="Your Name" required="required"
+                        tabindex="1" autofocus="autofocus" />
+                </label>
+            </div>
+            <div>
+                <label for="email">
+                    <span class="required">Email: *</span>
+                    <input type="email" id="email" name="email" value="ronaldm.ramoshaba@gmail.com"
+                        placeholder="Your Email" tabindex="2" required="required" />
+                </label>
+            </div>
+            <div>
+                <label for="subject">
+                    <span>Subject: </span>
+                    <select id="subject" name="subject" tabindex="4">
+                        <option value="interview-request">Interview Request</option>
+                        <option value="job-offer-discussion">Job Offer Discussion</option>
+                        <option value="request-info">Request for More Information</option>
+                        <option value="job-opportunity">Job Opportunity Discussion</option>
+                        <option value="next-steps">Next Steps in Hiring Process</option>
+                    </select>
+                </label>
+            </div>
+            <div>
+                <label for="message">
+                    <span class="required">Message: *</span>
+                    <textarea id="message" name="message" placeholder="Please write your message here." tabindex="5"
+                        required="required"></textarea>
+                </label>
+            </div>
+            <div>
+                <button name="submit" type="submit" id="submit">SEND</button>
+            </div>
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+      <section id="footer" class="wrapper">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Address</h3>
+            <p>
+              Faure Avenue<br />
+              Willows, Bloemfontein<br />
+              Free State, South Africa<br />
+              9301
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Contact</h3>
+            <p>
+              Email:
+              <a href="mailto:ronaldm.ramoshaba@gmail.com"
+                >ronaldm.ramoshaba@gmail.com</a
+              >
+            </p>
+            <p>Phone: +27 337 9782</p>
+          </div>
+          <div class="footer-section">
+            <h3>Social</h3>
+            <p>
+              <a href="https://github.com/account"
+                ><i class="fab fa-github"></i> Github</a
+              ><br />
+              <a
+                href="https://www.linkedin.com/in/masilo-ronald-ramoshaba/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BCZlhtpmQTGC2b297nn3WrA%3D%3D"
+                ><i class="fab fa-linkedin"></i> linkedin</a
+              ><br />
+            </p>
+          </div>
+        </div>
+
+        <hr />
+
+        <div id="copyright">
+          <ul>
+            <li>&copy; 2025</li>
+            <li>Design: <a href="#">DigitalDen inc.</a></li>
+          </ul>
+        </div>
+      </section>
+
+
+    <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="text/javascript" src="contact.js">
+        (function () {
+            emailjs.init("6rzLGw-JMSPCW2MVZ"); // Initialize EmailJS with your user ID
+        })();
+    </script>
+    <script src="contact.js"></script>
+</body>
+
+</html>

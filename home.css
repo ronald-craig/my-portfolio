@@ -1,0 +1,192 @@
+/* ===== Global Styles ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #EAF9E7;
+    color: #013237;
+}
+
+a {
+    color: #013237;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #4CA771;
+}
+
+/* === Header wrapper === */
+#header {
+    background-image: url('images/banner.jpg');
+    /* background-color: #013237; */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* === NAV inside a rounded rectangle === */
+#nav-container {
+    display: inline-block;
+    background-color: transparent;
+    border: 2px solid #EAF9E7;
+    border-radius: 12px;
+    padding: 10px 25px;
+    margin-bottom: 20px;
+}
+
+#nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+#nav ul li a {
+    color: #EAF9E7;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+#nav ul li a:hover {
+    background-color: #4CA771;
+    border-radius: 6px;
+    color: white;
+}
+
+/* === Branding (Name + Slogan) === */
+#branding {
+    margin-top: 20px;
+    color: #C0E6BA;
+}
+
+#branding h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #4CA771;
+}
+
+#branding p {
+    font-size: 18px;
+    font-style: italic;
+    color: #EAF9E7;
+}
+
+
+/* ===== Highlights (BIO Section) ===== */
+.wrapper.style3 {
+    background-color: #C0E6BA;
+    padding: 60px 20px;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    color: #013237;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.hightlight {
+    background-color: #EAF9E7;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 50, 55, 0.1);
+    text-align: center;
+}
+
+.hightlight h3 {
+    color: #4CA771;
+    margin-top: 15px;
+}
+
+.hightlight p {
+    font-size: 16px;
+    color: #013237;
+}
+
+/* Profile Picture */
+.profile-pic {
+    border-radius: 10%;
+    border: 2px solid #4CA771;
+}
+
+/* ===== Footer ===== */
+#footer {
+    background-color: #013237;
+    color: white;
+    padding: 60px 20px 20px;
+    text-align: center;
+}
+
+.footer-section i {
+    margin-right: 8px;
+}
+
+
+#footer .footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+#footer .footer-section {
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    padding: 10px 20px;
+}
+
+#footer h3 {
+    color: #C0E6BA;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#footer p,
+#footer a {
+    color: #EAF9E7;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#footer a:hover {
+    color: #4CA771;
+}
+
+/* Horizontal line under footer content */
+#footer hr {
+    border: none;
+    border-top: 1px solid #4CA771;
+    margin: 30px auto;
+    width: 80%;
+}
+
+/* ===== Copyright ===== */
+#copyright {
+    font-size: 14px;
+    color: #C0E6BA;
+    text-align: center;
+}
+
+#copyright ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#copyright li {
+    display: inline;
+}
+

@@ -1,0 +1,194 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body Styling ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #EAF9E7;
+  color: #013237;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #EAF9E7;
+}
+
+a:hover {
+  color: #4CA771;
+}
+
+/* ===== Header Section (with full background image like home) ===== */
+#header {
+  background-image: url('images/banner.jpg'); /* make sure this path is correct */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* ===== Nav Rectangle ===== */
+#nav-container {
+  display: inline-block;
+  background-color: transparent;
+  border: 2px solid #EAF9E7;
+  border-radius: 12px;
+  padding: 10px 25px;
+  backdrop-filter: brightness(0.9); /* Optional: slight dimming for contrast */
+}
+
+/* ===== Nav Links ===== */
+#nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+#nav ul li a {
+  color: #EAF9E7;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+#nav ul li a:hover {
+  background-color: #4CA771;
+  color: white;
+}
+
+/* ===== Main Content ===== */
+.title {
+    text-align: center;
+    margin: 40px 0;
+    text-transform: uppercase;
+}
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.cv-download {
+    text-align: center;
+    margin: 40px 0;
+    
+}
+
+.fas fa-downlod {
+    display: inline-block;
+    background-color: #4CA771;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.fas fa-downlod:hover {
+    color: #367851;
+    
+}
+
+.download {
+    display: inline-block;
+    background-color: #4CA771;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.download:hover {
+    color: #EAF9E7;
+    background-image: url('images/download-icon.png'); /* Ensure this path is correct */
+}
+
+
+/* ===== Footer ===== */
+#footer {
+    background-color: #013237;
+    color: white;
+    padding: 60px 20px 20px;
+    text-align: center;
+}
+
+.footer-section i {
+    margin-right: 8px;
+}
+
+
+#footer .footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+#footer .footer-section {
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    padding: 10px 20px;
+}
+
+#footer h3 {
+    color: #C0E6BA;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#footer p,
+#footer a {
+    color: #EAF9E7;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#footer a:hover {
+    color: #4CA771;
+}
+
+/* Horizontal line under footer content */
+#footer hr {
+    border: none;
+    border-top: 1px solid #4CA771;
+    margin: 30px auto;
+    width: 80%;
+}
+
+/* ===== Copyright ===== */
+#copyright {
+    font-size: 14px;
+    color: #C0E6BA;
+    text-align: center;
+}
+
+#copyright ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#copyright li {
+    display: inline;
+}
